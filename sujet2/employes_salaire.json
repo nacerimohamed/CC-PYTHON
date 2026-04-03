@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "nom": "ALAMI",
+    "prenom": "Ahmed",
+    "poste": "Manager",
+    "salaire": 5000.0,
+    "prime": 500.0,
+    "salaire_total": 5500.0
+  },
+  {
+    "id": "2",
+    "nom": "RAMI",
+    "prenom": "Amina",
+    "poste": "Développeur",
+    "salaire": 4000.0,
+    "prime": 400.0,
+    "salaire_total": 4400.0
+  },
+  {
+    "id": "3",
+    "nom": "JAAFARI",
+    "prenom": "Khalid",
+    "poste": "Technicien",
+    "salaire": 3500.0,
+    "prime": 300.0,
+    "salaire_total": 3800.0
+  },
+  {
+    "id": "4",
+    "nom": "MORABIT",
+    "prenom": "Sofia",
+    "poste": "Designer",
+    "salaire": 3700.0,
+    "prime": 350.0,
+    "salaire_total": 4050.0
+  },
+  {
+    "id": "5",
+    "nom": "KABIRI",
+    "prenom": "Hamid",
+    "poste": "Analyste",
+    "salaire": 4500.0,
+    "prime": 450.0,
+    "salaire_total": 4950.0
+  }
+]

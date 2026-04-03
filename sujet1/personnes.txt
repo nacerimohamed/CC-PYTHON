@@ -1,0 +1,3 @@
+Nom: ALAMI, Age: 25, Ville: Agadir
+Nom: RAMI, Age: 30, Ville: Ouarzazate
+Nom: KABIRI, Age: 35, Ville: Tanger
